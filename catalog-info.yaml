@@ -1,0 +1,22 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: jeandidier_alb
+  title: Jeandidier ALB
+  description: Public Application Load Balancer (HTTP 80 to the app, 8080 to Netdata) in front of an Ubuntu 24.04 Auto Scaling Group in private subnets, with CPU-based CloudWatch scaling policies, provisioned with Terraform.
+  annotations:
+    github.com/project-slug: KiSsWave/terraform-aws-autoscaling
+  tags:
+    - aws
+    - terraform
+    - alb
+    - autoscaling
+    - netdata
+  links:
+    - url: https://github.com/KiSsWave/terraform-aws-autoscaling
+      title: Repository
+      icon: github
+spec:
+  type: service
+  lifecycle: experimental
+  owner: students
